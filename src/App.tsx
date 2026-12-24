@@ -145,9 +145,9 @@ function DatePicker() {
       <div className="finale-inner">
         <div className="finale-heading reveal">
           <div className="heart-orbit"><Heart size={27} strokeWidth={1.4} /></div>
-          <SectionLabel>Jetzt föhst nur nu du</SectionLabel>
-          <h2 id="date-title">Wann gehört<br /> der Tag <em>uns?</em></h2>
-          <p>Trog unten einen oder mehr Termine ei. Um den Rest kümmer ich mich.</p>
+          <SectionLabel>Du fehlst nu (und mir...)</SectionLabel>
+          <h2 id="date-title">Waun moch ma d' <em>City unsicher?</em></h2>
+          <p>Trog unten einen oder mehr Termine ei. Um den Rest kümmer i mi.</p>
         </div>
         <form className="date-card reveal" onSubmit={shareMessage}>
           <div className="date-card-heading">
@@ -186,11 +186,15 @@ function DatePicker() {
           <button type="button" className="copy-button" onClick={copyMessage} disabled={!dates.length || hasInvalidInput}>
             <Copy size={16} /> Oder Nachricht kopieren
           </button>
-          <p className="form-note">Du entscheidest, an wen du die Termine schickst. Sie werden nicht automatisch gesendet.</p>
           {status && <p className="status-message" role="status">{status}</p>}
           {manualCopy && <textarea aria-label="Nachricht zum Kopieren" readOnly value={message} rows={5} onFocus={(event) => event.target.select()} />}
         </form>
-        <div className="closing reveal"><p>Hob di sehr sehr sehr lieb.</p><Heart size={22} strokeWidth={1.4} /></div>
+        <div className="closing reveal">
+          <p>Hob di sehr sehr sehr lieb ♥️</p>
+          <Heart size={22} strokeWidth={1.4} />
+          <Heart size={22} strokeWidth={1.4} />
+          <Heart size={22} strokeWidth={1.4} />
+        </div>
       </div>
     </section>
   );
@@ -249,9 +253,9 @@ function Story() {
         <div className="intro-overlay" />
         <Stars />
         <div className="intro-content">
-          <div className="reveal-intro intro-kicker"><Heart size={18} strokeWidth={1.4} /><span>Dann hab ich wohl ins Schwarze getroffen.</span></div>
-          <h1 id="intro-title" className="reveal-intro">Ich hab für dich:<br />Ein Tag <em>Wien.</em></h1>
-          <p className="reveal-intro">Hat bissl gedauert, aber hier ist es, dein Weihnachtsgeschenk.</p>
+          <div className="reveal-intro intro-kicker"><Heart size={18} strokeWidth={1.4} /><span>Daun hob i woi ins Schwarze troffn.</span></div>
+          <h1 id="intro-title" className="reveal-intro">I hob für di:<br />Ein Tag <em>Wien.</em></h1>
+          <p className="reveal-intro">Hat bissl gedauert, oba do isses, dei Weihnachtsgeschenk.</p>
           <ScrollHint target="anreise" />
         </div>
       </section>
@@ -261,7 +265,7 @@ function Story() {
             <SectionLabel>Inizio</SectionLabel>
             <h2 id="travel-title">Auf geht's<br /> <em>nach Wien.</em></h2>
             <p>Zug, Auto, ich fahr, du fährst, da müss ma noch a Münze werfen.</p>
-            <p className="little-aside">Oba wurst, wir haben den ganzen Tag Zeit.</p>
+            <p className="little-aside">Oba egal, mia hom in ganzen Tag Zeit.</p>
           </div>
           <figure className="travel-photo photo-frame reveal">
             <Photo name="train" alt="Verschneite Berge vor einem Zugfenster" className="parallax-image" />
@@ -295,14 +299,14 @@ function Story() {
           <div className="ocean-copy reveal">
             <SectionLabel>Stazione: due</SectionLabel>
             <h2 id="ocean-title"><em>FIHHHHHHHH.</em></h2>
-            <p>Oiso Haus des Meeres. I hoff du woast du nd zu oft dort...</p>
+            <p>Oiso Haus des Meeres. I hoff du woast du ned zu oft dort...</p>
             <a className="subtle-link" href={LINKS.aquarium} target="_blank" rel="noreferrer">Haus des Meeres</a>
           </div>
         </div>
         <div className="ocean-follow chapter-inner">
           <div className="ocean-copy reveal">
             <h2>Am <em>Dach</em><br /> woa i nu nie</h2>
-            <p>Am Haus des Meeres soids a richtig cooles Dach mit am banger Ausblick geben. Kenn i nu goa nd. Deaf i ma des mit dir angucken?</p>
+            <p>Am Haus des Meeres soids a richtig cooles Dach mit am krassen Ausblick geben. Kenn i nu goa ned. Deaf i ma des mit dir angucken?</p>
           </div>
           <span className="ocean-credit">Fihhhhhhhh</span>
         </div>
@@ -310,9 +314,9 @@ function Story() {
       <section className="food chapter" id="essen" aria-labelledby="food-title">
         <div className="chapter-inner food-content reveal">
           <div className="food-icon" aria-hidden="true"><span>🥢</span></div>
-          <SectionLabel>Stazione: weiter zählen kann i nd</SectionLabel>
+          <SectionLabel>Stazione: 3 (mehr Italienisch kann i ned...)</SectionLabel>
           <h2 id="food-title"><em>Happa<br />Happa.</em></h2>
-          <p>Essen fassen! Wos genau entscheid ma spontan, ow i wett mia finden an netten Chinesen.</p>
+          <p>Essen fassen! Wos genau entscheid ma spontan, oba i wett mia finden an netten Chinesen.</p>
           <p className="little-aside">Mia hom kan Stress.</p>
         </div>
       </section>
@@ -323,9 +327,9 @@ function Story() {
           <div className="ice-copy reveal">
             <SectionLabel>Wiener Eistraum</SectionLabel>
             <h2 id="ice-title">Du, I &amp;<br /> ziemlich vü <em>Eis.</em></h2>
-            <p>Du woitast mir s Eislaufen beibringa.<br /> Do kimm i woi nd aus...</p>
+            <p>Du woitast mir s Eislaufen beibringa.<br /> Do kimm i woi ned aus...</p>
             <p className="little-aside">I hoff i kann danoch nu laufen...</p>
-            <div className="weather-note"><Snowflake size={20} strokeWidth={1.5} /><span>Da Wiener Eistraum hod nur begrenzt offen, und Wetter muaß a passen. Sehn ma eh, sonst geh ma bummeln, mia san jo dynamnisch</span></div>
+            <div className="weather-note"><Snowflake size={20} strokeWidth={1.5} /><span>Da Wiener Eistraum hod nur begrenzt offen, und Wetter muaß hoid a passen. Sehn ma eh, sonst geh ma bummeln, mia san jo dynamisch</span></div>
             <a className="subtle-link" href={LINKS.ice} target="_blank" rel="noreferrer">Zur Website</a>
           </div>
         </div>
@@ -335,10 +339,10 @@ function Story() {
         <div className="chapter-inner stars-content reveal">
           <MoonStar size={37} strokeWidth={1.25} />
           <SectionLabel>Wenn Englein reisen wird sich das Wetter weisen</SectionLabel>
-          <h2 id="stars-title">Wie vü <em>Sternchen</em><br /> kriegt unser Tag?</h2>
+          <h2 id="stars-title">Wie vü <em>Sternchen</em><br /> san do oben?</h2>
           <p>Waun Uhrzeit und Wetter passn, suach ma uns a Platzerl zum Stargazen. Sunst moch ma uns entspannt aufn Heimweg.</p>
-          <p className="little-aside">Wie der Tag endet, entscheid ma spontan.</p>
-          <a className="text-button" href="#termin">Wann hast du Zeit? <ArrowDown size={18} /></a>
+          <p className="little-aside">Des steht nu in de Sterne...</p>
+          <a className="text-button" href="#termin">When you having Zeit? <ArrowDown size={18} /></a>
         </div>
       </section>
       <DatePicker />

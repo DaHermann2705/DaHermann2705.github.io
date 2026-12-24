@@ -42,7 +42,7 @@ export function validDates(values: string[], min = minimumDate()): string[] {
 export function makeMessage(values: string[]): string {
   const dates = values.map(formatDate);
   if (dates.length === 0) return "";
-  return `Oiso für Wien hätt i Zeit am...\n ${dates.length === 1 ? "am" : "an diesen Tagen:"}\n${dates.join("\n")}\nBei dir?`;
+  return `Oiso für Wien hätt i Zeit am...\n ${dates.join("\n")}\nBei dir?`;
 }
 
 export function loadDates(): string[] {
