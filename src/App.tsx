@@ -172,7 +172,7 @@ function DatePicker() {
           )}
           {hasInvalidInput && <p className="date-note" role="alert">Bitte wähle ein gültiges Datum ab heute.</p>}
           {hasOutsideSeason && (
-            <p className="date-note">Da Eistraum hod on mind. einem vo deine Termine nd offen. Is ow auf keinen Fall a Problem! Mia mochn wos ondas wos Spaß mocht.</p>
+            <p className="date-note">Da Eistraum hod on mind. einem vo deine Termine ned offen. Is oba auf keinen Fall a Problem! Mia mochn wos ondas wos Spaß mocht.</p>
           )}
           {dates.length > 0 && (
             <div className="date-summary">
