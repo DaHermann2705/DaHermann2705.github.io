@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+pages/
+winterabenteuer-2026.html
+
+# PhpStorm / JetBrains
+.idea/
+*.iml
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+*.local
+
+# Cache
+.vite/
+.cache/
+*.tsbuildinfo
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# OpenAI workspace
+.openai/
